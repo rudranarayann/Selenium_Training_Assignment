@@ -1,0 +1,421 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>18/1/0</td>
+</tr><tr>
+<td>Started on:</td><td>Wed Nov 19 01:41:05 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>323 seconds (323094 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='automationProjectEndToEnd.TC_DWS_017RP.books()'><b>books</b><br>Test class: automationProjectEndToEnd.TC_DWS_017RP<br/>
+<a href="#Output-1646410010" onClick='toggleBox("Output-1646410010", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1646410010" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1646410010">
+Browser got lunched: <br/>
+Browser got Maximize: <br/>
+click on Books<br/>
+</div>
+</td>
+<td><div><pre>org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: chrome=142.0.7444.163)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: &apos;4.38.0&apos;, revision: &apos;6b412e825c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.7&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0997176c89cc78b79bb6fdf86358fa50, clickElement {id=f.DA3CD4474D0A1085C8A86E9364F751C6.d.B85858AC8020C1118C410C3CBA229182.e.39}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.163, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\hp\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53742}, goog:processID: 11660, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53742/devtoo..., se:cdpVersion: 142.0.7444.163, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (0997176c89cc78b79bb6fdf86358fa50)] -&gt; partial link text: Books]
+Session ID: 0997176c89cc78b79bb6fdf86358fa50
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at automationProjectEndToEnd.TC_DWS_017RP.books(TC_DWS_017RP.java:30)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1646410010", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1646410010'><pre>org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: chrome=142.0.7444.163)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: &apos;4.38.0&apos;, revision: &apos;6b412e825c&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.7&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0997176c89cc78b79bb6fdf86358fa50, clickElement {id=f.DA3CD4474D0A1085C8A86E9364F751C6.d.B85858AC8020C1118C410C3CBA229182.e.39}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.163, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\hp\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53742}, goog:processID: 11660, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53742/devtoo..., se:cdpVersion: 142.0.7444.163, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (0997176c89cc78b79bb6fdf86358fa50)] -&gt; partial link text: Books]
+Session ID: 0997176c89cc78b79bb6fdf86358fa50
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at automationProjectEndToEnd.TC_DWS_017RP.books(TC_DWS_017RP.java:30)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>8</td>
+<td>automationProjectEndToEnd.TC_DWS_017RP@7c6908d7</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='automationProjectEndToEnd.TC_DWS_019CONT.contact()'><b>contact</b><br>Test class: automationProjectEndToEnd.TC_DWS_019CONT<br/>
+<a href="#Output-1333923650" onClick='toggleBox("Output-1333923650", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1333923650" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1333923650">
+Browser got lunched: <br/>
+Browser got Maximize: <br/>
+Click on contact us<br/>
+Enter your quri answer click on subumit button<br/>
+Your enquiry has been successfully sent to the store owner.<br/>
+</div>
+</td>
+<td></td>
+<td>17</td>
+<td>automationProjectEndToEnd.TC_DWS_019CONT@3857f613</td></tr>
+<tr>
+<td title='automationProjectEndToEnd.TC_DWS_016BS.back()'><b>back</b><br>Test class: automationProjectEndToEnd.TC_DWS_016BS<br/>
+<a href="#Output-1408538096" onClick='toggleBox("Output-1408538096", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1408538096" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1408538096">
+Browser got lunched: <br/>
+Browser got Maximize: <br/>
+click on add address<br/>
+Click on Dowload The products<br/>
+You are not currently subscribed to any Back In Stock notification lists  message should be diaplayed<br/>
+</div>
+</td>
+<td></td>
+<td>9</td>
+<td>automationProjectEndToEnd.TC_DWS_016BS@4b2bac3f</td></tr>
+<tr>
+<td title='automationProjectEndToEnd.TC_DWS_012W.toNavigateWishList()'><b>toNavigateWishList</b><br>Test class: automationProjectEndToEnd.TC_DWS_012W<br/>
+<a href="#Output-802628402" onClick='toggleBox("Output-802628402", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-802628402" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-802628402">
+Browser launched successfully<br/>
+Login page loaded successfully<br/>
+Logged in successfully<br/>
+Wishlist page validated successfully<br/>
+Browser closed<br/>
+</div>
+</td>
+<td></td>
+<td>8</td>
+<td>automationProjectEndToEnd.TC_DWS_012W@1a677343</td></tr>
+<tr>
+<td title='automationProjectEndToEnd.TC_DWS_005.toNavigateDigitalDownload()'><b>toNavigateDigitalDownload</b><br>Test class: automationProjectEndToEnd.TC_DWS_005<br/>
+<a href="#Output-626393072" onClick='toggleBox("Output-626393072", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-626393072" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-626393072">
+Digital downloads page loaded successfully<br/>
+Order placed successfully<br/>
+</div>
+</td>
+<td></td>
+<td>11</td>
+<td>automationProjectEndToEnd.TC_DWS_005@185a6e9</td></tr>
+<tr>
+<td title='automationProjectEndToEnd.TC_DWS_018FB.google()'><b>google</b><br>Test class: automationProjectEndToEnd.TC_DWS_018FB<br/>
+<a href="#Output-1916224178" onClick='toggleBox("Output-1916224178", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1916224178" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1916224178">
+Browser got lunched: <br/>
+Browser got Maximize: <br/>
+Click on face<br/>
+Face book page got opend<br/>
+</div>
+</td>
+<td></td>
+<td>18</td>
+<td>automationProjectEndToEnd.TC_DWS_018FB@3c9754d8</td></tr>
+<tr>
+<td title='automationProjectEndToEnd.TC_DWS_003.toNavigateElectronics()'><b>toNavigateElectronics</b><br>Test class: automationProjectEndToEnd.TC_DWS_003<br/>
+<a href="#Output-1693540983" onClick='toggleBox("Output-1693540983", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1693540983" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1693540983">
+Electronics page got load sucess fully<br/>
+Order placed successfully<br/>
+</div>
+</td>
+<td></td>
+<td>11</td>
+<td>automationProjectEndToEnd.TC_DWS_003@4116aac9</td></tr>
+<tr>
+<td title='automationProjectEndToEnd.TC_DWS_013P.toNavigateProfile()'><b>toNavigateProfile</b><br>Test class: automationProjectEndToEnd.TC_DWS_013P</td>
+<td></td>
+<td>1</td>
+<td>automationProjectEndToEnd.TC_DWS_013P@198b6731</td></tr>
+<tr>
+<td title='automationProjectEndToEnd.TC_DWS_001.navigateBooks()'><b>navigateBooks</b><br>Test class: automationProjectEndToEnd.TC_DWS_001<br/>
+<a href="#Output-1898730595" onClick='toggleBox("Output-1898730595", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1898730595" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1898730595">
+Books page successfully loaded<br/>
+Order placed successfully<br/>
+</div>
+</td>
+<td></td>
+<td>10</td>
+<td>automationProjectEndToEnd.TC_DWS_001@74e52ef6</td></tr>
+<tr>
+<td title='automationProjectEndToEnd.TC_DWS_004.toNavigateApparelShoes()'><b>toNavigateApparelShoes</b><br>Test class: automationProjectEndToEnd.TC_DWS_004<br/>
+<a href="#Output-1676010932" onClick='toggleBox("Output-1676010932", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1676010932" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1676010932">
+Apparel & Shoes page got load sucess fully<br/>
+Order placed successfully<br/>
+</div>
+</td>
+<td></td>
+<td>12</td>
+<td>automationProjectEndToEnd.TC_DWS_004@1fa121e2</td></tr>
+<tr>
+<td title='automationProjectEndToEnd.TC_DWS_014DL.removing_allproducts()'><b>removing_allproducts</b><br>Test class: automationProjectEndToEnd.TC_DWS_014DL<br/>
+<a href="#Output-688361522" onClick='toggleBox("Output-688361522", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-688361522" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-688361522">
+Browser got lunched: <br/>
+Browser got Maximize: <br/>
+click on Books<br/>
+click on add to cart  button <br/>
+Click on Apparel & Shoes <br/>
+Click on art to cart button<br/>
+click on shopping cart<br/>
+Your Shopping Cart is empty<br/>
+</div>
+</td>
+<td></td>
+<td>16</td>
+<td>automationProjectEndToEnd.TC_DWS_014DL@489115ef</td></tr>
+<tr>
+<td title='automationProjectEndToEnd.TC_DWS_007.toNavigateGiftCard()'><b>toNavigateGiftCard</b><br>Test class: automationProjectEndToEnd.TC_DWS_007<br/>
+<a href="#Output-1376425471" onClick='toggleBox("Output-1376425471", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1376425471" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1376425471">
+Gift Cards page loaded successfully<br/>
+Shipping step skipped (likely virtual product)<br/>
+Shipping method step skipped<br/>
+Order placed successfully<br/>
+</div>
+</td>
+<td></td>
+<td>30</td>
+<td>automationProjectEndToEnd.TC_DWS_007@4d1c00d0</td></tr>
+<tr>
+<td title='automationProjectEndToEnd.TC_DWS_008R.toNavigateRegisterPage()'><b>toNavigateRegisterPage</b><br>Test class: automationProjectEndToEnd.TC_DWS_008R</td>
+<td></td>
+<td>15</td>
+<td>automationProjectEndToEnd.TC_DWS_008R@79079097</td></tr>
+<tr>
+<td title='automationProjectEndToEnd.TC_DWS_009l.toNavigateLogIn()'><b>toNavigateLogIn</b><br>Test class: automationProjectEndToEnd.TC_DWS_009l<br/>
+<a href="#Output-547973118" onClick='toggleBox("Output-547973118", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-547973118" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-547973118">
+Browser got lunched Sucessfully:<br/>
+Login page got loaded sucessfully<br/>
+</div>
+</td>
+<td></td>
+<td>7</td>
+<td>automationProjectEndToEnd.TC_DWS_009l@6ed3ccb2</td></tr>
+<tr>
+<td title='automationProjectEndToEnd.TC_DWS_002.toNavigateComputer()'><b>toNavigateComputer</b><br>Test class: automationProjectEndToEnd.TC_DWS_002<br/>
+<a href="#Output-1014278669" onClick='toggleBox("Output-1014278669", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1014278669" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1014278669">
+Computers page got load sucess fully<br/>
+Order placed successfully<br/>
+</div>
+</td>
+<td></td>
+<td>10</td>
+<td>automationProjectEndToEnd.TC_DWS_002@62ddbd7e</td></tr>
+<tr>
+<td title='automationProjectEndToEnd.TC_DWS_011SH.toNavigateShopCart()'><b>toNavigateShopCart</b><br>Test class: automationProjectEndToEnd.TC_DWS_011SH<br/>
+<a href="#Output-510445648" onClick='toggleBox("Output-510445648", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-510445648" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-510445648">
+Browser launched successfully<br/>
+Login page loaded successfully<br/>
+Logged in successfully<br/>
+Shopping cart page validated successfully<br/>
+Browser closed<br/>
+</div>
+</td>
+<td></td>
+<td>9</td>
+<td>automationProjectEndToEnd.TC_DWS_011SH@7eac9008</td></tr>
+<tr>
+<td title='automationProjectEndToEnd.TC_DWS_015EM.books()'><b>books</b><br>Test class: automationProjectEndToEnd.TC_DWS_015EM<br/>
+<a href="#Output-1273012861" onClick='toggleBox("Output-1273012861", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1273012861" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1273012861">
+Browser got lunched: <br/>
+Browser got Maximize: <br/>
+click on Books<br/>
+Click on email to a your frined button<br/>
+Add yor friend email and  click on send button<br/>
+Email sent sucessfull messsage should be displayed<br/>
+</div>
+</td>
+<td></td>
+<td>10</td>
+<td>automationProjectEndToEnd.TC_DWS_015EM@15de0b3c</td></tr>
+<tr>
+<td title='automationProjectEndToEnd.TC_DWS_020ORD.ordered()'><b>ordered</b><br>Test class: automationProjectEndToEnd.TC_DWS_020ORD<br/>
+<a href="#Output-686904524" onClick='toggleBox("Output-686904524", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-686904524" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-686904524">
+Browser got lunched: <br/>
+Browser got Maximize: <br/>
+click on add address<br/>
+Click on orders<br/>
+My aaccounts  oder page got opend<br/>
+</div>
+</td>
+<td></td>
+<td>6</td>
+<td>automationProjectEndToEnd.TC_DWS_020ORD@3bf7ca37</td></tr>
+<tr>
+<td title='automationProjectEndToEnd.TC_DWS_006.toNavigateJewelry()'><b>toNavigateJewelry</b><br>Test class: automationProjectEndToEnd.TC_DWS_006<br/>
+<a href="#Output-435460010" onClick='toggleBox("Output-435460010", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-435460010" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-435460010">
+Jewelry page got load sucess fully<br/>
+Order placed successfully<br/>
+</div>
+</td>
+<td></td>
+<td>10</td>
+<td>automationProjectEndToEnd.TC_DWS_006@4e08711f</td></tr>
+</table><p>
+</body>
+</html>

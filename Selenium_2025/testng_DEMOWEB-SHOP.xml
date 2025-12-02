@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="automationProjectEndToEnd.TC_DWS_005"/>
+      <class name="automationProjectEndToEnd.TC_DWS_004"/>
+      <class name="automationProjectEndToEnd.TC_DWS_011SH"/>
+      <class name="automationProjectEndToEnd.TC_DWS_003"/>
+      <class name="automationProjectEndToEnd.TC_DWS_002"/>
+      <class name="automationProjectEndToEnd.TC_DWS_001"/>
+      <class name="automationProjectEndToEnd.TC_DWS_009l"/>
+      <class name="automationProjectEndToEnd.TC_DWS_012W"/>
+      <class name="automationProjectEndToEnd.TC_DWS_015EM"/>
+      <class name="automationProjectEndToEnd.TC_DWS_014DL"/>
+      <class name="automationProjectEndToEnd.TC_DWS_019CONT"/>
+      <class name="automationProjectEndToEnd.TC_DWS_013P"/>
+      <class name="automationProjectEndToEnd.TC_DWS_017RP"/>
+      <class name="automationProjectEndToEnd.TC_DWS_018FB"/>
+      <class name="automationProjectEndToEnd.TC_DWS_020ORD"/>
+      <class name="automationProjectEndToEnd.TC_DWS_010S"/>
+      <class name="automationProjectEndToEnd.TC_DWS_008R"/>
+      <class name="automationProjectEndToEnd.TC_DWS_007"/>
+      <class name="automationProjectEndToEnd.TC_DWS_016BS"/>
+      <class name="automationProjectEndToEnd.TC_DWS_006"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
